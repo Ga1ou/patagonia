@@ -39,7 +39,7 @@ hedge_fund/
 ## 安裝與執行
 
 ```powershell
-cd "C:\Users\shaun.sun\Desktop\hedge_fund"
+cd patagonia
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
