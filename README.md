@@ -1,3 +1,5 @@
+![patagonia 首圖](docs/banner.svg)
+
 # Taiwan Financial Collector (Desktop GUI)
 
 這是一個 Python 桌面應用程式，用來蒐集台灣公司季度財報與管理 EPS。

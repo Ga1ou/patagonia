@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">patagonia</title>
+  <desc id="d">Banner: a report card with five rising bars and an earnings line, next to a coin.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+<g transform="rotate(-4 720 180)"><rect x="568" y="80" width="320" height="220" rx="18" fill="#1F3B3A" opacity="0.18"/><rect x="560" y="70" width="320" height="220" rx="18" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><path d="M560 112 V88 Q560 70 578 70 H862 Q880 70 880 88 V112 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><text x="580" y="98" class="sans" font-size="16" font-weight="700" letter-spacing="2" fill="#FFFFFF">季度財報 · EPS</text><rect x="588" y="212" width="36" height="50" rx="5" fill="#CFE6DC"/><rect x="644" y="188" width="36" height="74" rx="5" fill="#CFE6DC"/><rect x="700" y="196" width="36" height="66" rx="5" fill="#CFE6DC"/><rect x="756" y="158" width="36" height="104" rx="5" fill="#3E8E7E"/><rect x="812" y="130" width="36" height="132" rx="5" fill="#1F3B3A"/><polyline points="606,198 662,172 718,182 774,144 830,112" fill="none" stroke="#E86A4F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="606" cy="198" r="5" fill="#FFFFFF" stroke="#E86A4F" stroke-width="3"/><circle cx="662" cy="172" r="5" fill="#FFFFFF" stroke="#E86A4F" stroke-width="3"/><circle cx="718" cy="182" r="5" fill="#FFFFFF" stroke="#E86A4F" stroke-width="3"/><circle cx="774" cy="144" r="5" fill="#FFFFFF" stroke="#E86A4F" stroke-width="3"/><circle cx="830" cy="112" r="5" fill="#FFFFFF" stroke="#E86A4F" stroke-width="3"/></g><circle cx="922" cy="282" r="44" fill="#1F3B3A" opacity="0.18" transform="translate(6 8)"/><circle cx="922" cy="282" r="44" fill="#E9B44C" stroke="#1F3B3A" stroke-width="5"/><text x="922" y="298" text-anchor="middle" class="serif" font-size="46" font-weight="700" fill="#1F3B3A">$</text>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · SQLITE · 桌面程式</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">patagonia</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">台灣公司季度財報與 EPS 預估</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="86" height="34" rx="17" fill="#F6DCD2"/><text x="107" y="256" text-anchor="middle" fill="#1F3B3A">季度財報</text><rect x="162" y="234" width="90" height="34" rx="17" fill="#CFE6DC"/><text x="207" y="256" text-anchor="middle" fill="#1F3B3A">EPS 預估</text><rect x="264" y="234" width="90" height="34" rx="17" fill="#D6E8EE"/><text x="310" y="256" text-anchor="middle" fill="#1F3B3A">匯出 CSV</text></g>
+  </g>
+</svg>
